@@ -37,9 +37,12 @@ permalink: /caracteristicas
 - Contraseñas, claves y frases de paso guardadas en el llavero del dispositivo.
 - Sin cuentas, sin servidores propios, sin analíticas ni publicidad.
 
-## En preparación
+### También
 - **Escritorio remoto (RDP)** para servidores y equipos Windows.
-- Sincronización entre tus dispositivos con iCloud.
-- Reenvío de puertos, agente SSH y saltos por servidores intermedios (ProxyJump).
+- **Túneles** (locales, inversos y SOCKS), **agente SSH** y **servidores intermedios** (ProxyJump).
+- **FTP y FTPS**, **Telnet** y **herramientas de red** (ping, puertos, DNS, ruta y Wake-on-LAN).
+- **Sincronización con iCloud** entre Mac, iPhone e iPad (opcional).
+- En español e inglés, y también para **Windows** ([Microsoft Store](https://apps.microsoft.com/detail/9PJ9P1D275PD)).
+
+## En preparación
 - Transferencia de carpetas completas.
-- Versión en inglés de la app.
