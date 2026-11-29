@@ -4,7 +4,7 @@ title: Privacidad
 permalink: /privacidad
 ---
 
-_Última actualización: 27 de noviembre de 2026_
+_Última actualización: 29 de noviembre de 2026_
 
 NexoCMD está diseñada para que tus datos sean solo tuyos. Esta política se aplica a NexoCMD para Mac, iPhone, iPad
 y Windows.
@@ -51,6 +51,11 @@ cifradas, sin pasar por ningún servidor nuestro.
 
 La barra de estado ejecuta en tu servidor comandos de **solo lectura** para mostrar CPU, memoria, disco y red; esa
 información se muestra en pantalla y no se guarda ni se envía a nadie.
+
+**Aviso de versiones nuevas:** al abrirse, la app pregunta a la App Store (en Mac, iPhone y iPad) o a la Microsoft
+Store (en Windows) si hay una versión más reciente. La consulta solo lleva el identificador público de la app, ningún
+dato tuyo, y no pasa por ningún servidor nuestro. Puedes desactivarlo en Ajustes («Avisar de versiones nuevas al
+abrir»).
 
 ## Portapapeles
 

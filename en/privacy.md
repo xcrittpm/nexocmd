@@ -4,7 +4,7 @@ title: Privacy Policy
 permalink: /en/privacy
 ---
 
-_Last updated: November 27, 2026_
+_Last updated: November 29, 2026_
 
 This policy applies to NexoCMD for Mac, iPhone, iPad and Windows.
 
@@ -39,6 +39,12 @@ Folders you mark as "only on this device" are not synced. You can turn sync off 
 data from iCloud in your device's iCloud settings.
 
 The Windows version has no sync: its data stays on your computer.
+
+## Update check
+
+When it opens, the app asks the App Store (on Mac, iPhone and iPad) or the Microsoft Store (on Windows) whether a
+newer version is available. The request only carries the app's public identifier, no data about you, and never goes
+through any server of ours. You can turn it off in Settings ("Tell me about new versions on launch").
 
 ## Clipboard
 
