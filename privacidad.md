@@ -4,7 +4,7 @@ title: Privacidad
 permalink: /privacidad
 ---
 
-_Última actualización: 29 de noviembre de 2026_
+_Última actualización: 30 de noviembre de 2026_
 
 NexoCMD está diseñada para que tus datos sean solo tuyos. Esta política se aplica a NexoCMD para Mac, iPhone, iPad
 y Windows.
@@ -46,21 +46,22 @@ La versión para Windows no tiene sincronización: sus datos se quedan en tu equ
 ## Conexiones de red
 
 La app solo se conecta a los servidores que tú configuras, para las funciones que tú usas (terminal, archivos,
-estado del servidor, escritorio remoto). Esas comunicaciones van directamente de tu dispositivo a tu servidor,
-cifradas, sin pasar por ningún servidor nuestro.
+túneles, estado del servidor, escritorio remoto), y a las direcciones que escribes en las herramientas de red. Esas
+comunicaciones van directamente de tu dispositivo a su destino, sin pasar por ningún servidor nuestro, y cifradas salvo
+que uses un protocolo que no cifra, como Telnet o FTP sin TLS.
 
 La barra de estado ejecuta en tu servidor comandos de **solo lectura** para mostrar CPU, memoria, disco y red; esa
 información se muestra en pantalla y no se guarda ni se envía a nadie.
 
 **Aviso de versiones nuevas:** al abrirse, la app pregunta a la App Store (en Mac, iPhone y iPad) o a la Microsoft
 Store (en Windows) si hay una versión más reciente. La consulta solo lleva el identificador público de la app, ningún
-dato tuyo, y no pasa por ningún servidor nuestro. Puedes desactivarlo en Ajustes («Avisar de versiones nuevas al
-abrir»).
+dato tuyo, y no pasa por ningún servidor nuestro. En Mac, iPhone e iPad, hasta la
+versión 1.4, puedes desactivarla en Ajustes («Avisar de versiones nuevas al abrir»).
 
 ## Portapapeles
 
-En las sesiones de escritorio remoto, si tienes activado «Compartir portapapeles», el texto que copias se comparte
-entre tu dispositivo y el equipo remoto al que estás conectado. No pasa por ningún servidor nuestro.
+En las sesiones de escritorio remoto, si tienes activado «Compartir portapapeles», el texto y los archivos que
+copias se comparten entre tu dispositivo y el equipo remoto al que estás conectado. No pasa por ningún servidor nuestro.
 
 En el terminal, la app solo lee el portapapeles cuando tú pegas, y solo escribe en él cuando copias (o seleccionas
 texto, si tienes activado «Copiar al seleccionar»).

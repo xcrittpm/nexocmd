@@ -4,7 +4,7 @@ title: Privacy Policy
 permalink: /en/privacy
 ---
 
-_Last updated: November 29, 2026_
+_Last updated: November 30, 2026_
 
 This policy applies to NexoCMD for Mac, iPhone, iPad and Windows.
 
@@ -44,12 +44,13 @@ The Windows version has no sync: its data stays on your computer.
 
 When it opens, the app asks the App Store (on Mac, iPhone and iPad) or the Microsoft Store (on Windows) whether a
 newer version is available. The request only carries the app's public identifier, no data about you, and never goes
-through any server of ours. You can turn it off in Settings ("Tell me about new versions on launch").
+through any server of ours. On Mac, iPhone and iPad, up to version 1.4, you can turn it off in Settings ("Tell me
+about new versions on launch").
 
 ## Clipboard
 
-In Remote Desktop sessions, if "Share clipboard" is on, the text you copy is shared between your device and the
-remote computer you are connected to. It never goes through any server of ours.
+In Remote Desktop sessions, if "Share clipboard" is on, the text and files you copy are shared between your
+device and the remote computer you are connected to. It never goes through any server of ours.
 
 In the terminal, the app only reads the clipboard when you paste, and only writes to it when you copy (or select
 text, if "Copy on select" is on).
@@ -66,8 +67,10 @@ text, if "Copy on select" is on).
 
 ## Network connections
 
-The app only connects to the servers you configure, for the features you use. Traffic goes directly and encrypted
-from your device to your server, never through any server of ours. The status bar runs **read-only** commands on
+The app only connects to the servers you configure, for the features you use (terminal, files, tunnels,
+server status, remote desktop), and to the addresses you enter in the network tools. Traffic goes directly from your
+device to its destination, never through any server of ours, and is encrypted unless you use a protocol that isn't,
+such as Telnet or FTP without TLS. The status bar runs **read-only** commands on
 your server to display CPU, memory, disk and network usage; this information is shown on screen only.
 
 ## Children
