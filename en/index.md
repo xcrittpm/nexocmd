@@ -21,8 +21,7 @@ tunnels and network tools, in one app.
 - **Private by design**: no accounts, no ads, no tracking. Passwords and keys stay in your device's Keychain or in
   Windows Credential Manager.
 
-**Price:** free on Mac, iPhone and iPad. On Windows, free with up to 3 connections; with **NexoCMD Pro** (monthly
-subscription with a free week, or a one-time purchase), as many as you like.
+**Price:** free on Mac, iPhone, iPad and Windows.
 
 [Privacy policy](privacy) · [Support](support)
 

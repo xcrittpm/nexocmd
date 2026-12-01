@@ -20,8 +20,7 @@ SFTP y FTP, el escritorio remoto de Windows, Telnet, túneles y herramientas de 
 - **Privada por diseño**: sin cuentas, sin anuncios, sin seguimiento. Tus contraseñas y claves se quedan en el
   llavero de tu dispositivo o en el Administrador de credenciales de Windows.
 
-**Precio:** en Mac, iPhone e iPad, gratis. En Windows, gratis con hasta 3 conexiones; con **NexoCMD Pro**
-(suscripción mensual con una semana gratis o pago único), todas las que quieras.
+**Precio:** gratis en Mac, iPhone, iPad y Windows.
 
 [Manual de uso](manual) · [Características](caracteristicas) · [Novedades](novedades) · [Soporte](soporte) ·
 [Privacidad](privacidad) · [English](en/)

@@ -4,12 +4,16 @@ title: Novedades
 permalink: /novedades
 ---
 
+## Windows 1.2.1 — 1 de diciembre de 2026
+
+NexoCMD para Windows ahora es gratis, sin límite de conexiones ni compras.
+
 ## Windows 1.0 — 29 de noviembre de 2026
 
 NexoCMD llega a Windows, en la [Microsoft Store](https://apps.microsoft.com/detail/9PJ9P1D275PD): el mismo motor que
 en Mac, iPhone e iPad, con terminal SSH, archivos SFTP/FTP/FTPS, escritorio remoto, Telnet, túneles y herramientas de
-red. Gratis con hasta 3 conexiones; con NexoCMD Pro, todas las que quieras. La 1.0.1 trae un diseño renovado,
-«Ir a un servidor» con Ctrl+K y una ficha de cada servidor con sus métricas y sus túneles.
+red. La 1.0.1 trae un diseño renovado, «Ir a un servidor» con Ctrl+K y una ficha de cada servidor con sus métricas y
+sus túneles.
 
 ## Mac, iPhone e iPad — 1.3 (noviembre de 2026)
 
