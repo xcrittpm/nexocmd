@@ -4,6 +4,8 @@ title: Privacy Policy
 permalink: /en/privacy
 ---
 
+*[NexoCMD in English](./) · [What’s new](whats-new) · [Support](support) · [Privacy](privacy) · [Español](../)*
+
 _Last updated: December 15, 2026_
 
 This policy applies to NexoCMD for Mac, iPhone, iPad and Windows.

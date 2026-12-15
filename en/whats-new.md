@@ -4,6 +4,8 @@ title: What’s new
 permalink: /en/whats-new
 ---
 
+*[NexoCMD in English](./) · [What’s new](whats-new) · [Support](support) · [Privacy](privacy) · [Español](../)*
+
 ## Coming next (Mac, iPhone, iPad 1.5.11 and Windows 1.3.8)
 
 - **Sync with Windows**: your library on all your devices through a folder of your own (OneDrive, iCloud Drive, a

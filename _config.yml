@@ -15,3 +15,7 @@ minima:
 contact_email: "parne_oeste9e@icloud.com"
 baseurl: "/nexocmd"
 url: "https://xcrittpm.github.io"
+
+exclude:
+  - DESIGN.md
+  - README.md
