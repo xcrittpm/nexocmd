@@ -41,7 +41,7 @@ permalink: /caracteristicas
 - **Escritorio remoto (RDP)** para servidores y equipos Windows.
 - **Túneles** (locales, inversos y SOCKS), **agente SSH** y **servidores intermedios** (ProxyJump).
 - **FTP y FTPS**, **Telnet** y **herramientas de red** (ping, puertos, DNS, ruta y Wake-on-LAN).
-- **Sincronización con iCloud** entre Mac, iPhone e iPad (opcional).
+- **Sincronización con iCloud** entre Mac, iPhone e iPad, y **con Windows** a través de una carpeta tuya (OneDrive, un disco de red…), cifrada de extremo a extremo (opcional).
 - En español e inglés, y también para **Windows** ([Microsoft Store](https://apps.microsoft.com/detail/9PJ9P1D275PD)).
 
 ## En preparación

@@ -4,7 +4,7 @@ title: Privacidad
 permalink: /privacidad
 ---
 
-_Última actualización: 30 de noviembre de 2026_
+_Última actualización: 15 de diciembre de 2026_
 
 NexoCMD está diseñada para que tus datos sean solo tuyos. Esta política se aplica a NexoCMD para Mac, iPhone, iPad
 y Windows.
@@ -26,7 +26,7 @@ cuenta.
 las contraseñas, claves privadas y frases de paso en el **Administrador de
 credenciales de Windows**, cifradas por el sistema y solo en ese equipo.
 
-Estos datos no salen de tu dispositivo salvo que tú los exportes o actives la sincronización con iCloud.
+Estos datos no salen de tu dispositivo salvo que tú los exportes o actives una sincronización (con iCloud o por carpeta).
 
 ## Sincronización con iCloud (opcional)
 
@@ -41,7 +41,18 @@ guardarlas en el **llavero de iCloud**, que Apple cifra de extremo a extremo y s
 Las carpetas que marques como «solo en este dispositivo» no se sincronizan. Puedes desactivar la sincronización en
 cualquier momento, y borrar los datos de NexoCMD de iCloud desde los ajustes de iCloud de tu dispositivo.
 
-La versión para Windows no tiene sincronización: sus datos se quedan en tu equipo.
+## Sincronización con otros equipos por carpeta (opcional)
+
+Para juntar tu biblioteca entre Windows, Mac, iPhone e iPad, puedes elegir en Ajustes una **carpeta tuya**: una
+carpeta de OneDrive, iCloud Drive, Dropbox, un disco de red o un NAS. Cada equipo deja en ella un archivo **cifrado
+de extremo a extremo** (AES-256-GCM) con tus conexiones, carpetas, credenciales (sin sus contraseñas), plantillas,
+comandos guardados y, si lo eliges, los servidores de confianza. La clave se crea en tu equipo, se guarda solo en su
+llavero o en su Administrador de credenciales y no sale de él: para añadir otro equipo escribes tú el código de
+recuperación. Nosotros no tenemos ningún servidor y no recibimos esos datos.
+
+Las contraseñas, claves privadas y frases de paso **nunca** van a la carpeta. El servicio donde está la carpeta guarda
+los archivos cifrados y no puede leerlos; sí puede ver que usas NexoCMD, cuántos equipos la usan, el tamaño de cada
+archivo y cuándo cambia. Puedes dejar de sincronizar en cualquier momento y borrar la carpeta cuando quieras.
 
 ## Conexiones de red
 
@@ -68,13 +79,13 @@ texto, si tienes activado «Copiar al seleccionar»).
 
 ## Permisos
 
-- **Archivos**: solo los que eliges para subir o importar (por ejemplo, una exportación de Remote Desktop
-  Manager), y la carpeta Descargas en Mac para guardar descargas, capturas de pantalla y el texto del terminal.
+- **Archivos**: solo los que eliges para subir o importar (por ejemplo, una exportación de otra app de conexiones), y la carpeta Descargas en Mac para guardar descargas, capturas de pantalla y el texto del terminal.
 - **Archivos en Windows**: solo los que eliges para importar una clave o la biblioteca, y dónde guardar una
   exportación.
 - **Fotos** (iPhone y iPad): solo para **añadir** una captura de pantalla cuando tú eliges guardarla ahí. La app no
   lee tu fototeca.
 - **iCloud**: solo si activas la sincronización.
+- **Carpeta de la sincronización**: solo la que eliges para sincronizar con otros equipos.
 - **Red**: para conectar con tus servidores.
 
 ## Menores

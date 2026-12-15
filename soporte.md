@@ -29,9 +29,10 @@ Si has reinstalado el servidor, es normal: olvida el servidor en **Servidores de
 Si no esperabas el cambio, no continúes.
 
 **¿Puedo sincronizar mis conexiones entre dispositivos?**
-Sí, entre Mac, iPhone e iPad: activa **Sincronizar con iCloud** en Ajustes (es opcional). La versión para Windows no se
-sincroniza: usa **Exportar biblioteca** y **Importar** para llevar tus conexiones de un equipo a otro. La exportación no
-incluye contraseñas ni claves privadas.
+Sí, y es opcional. Entre Mac, iPhone e iPad: activa **Sincronizar con iCloud** en Ajustes. Para incluir también
+Windows: en Ajustes, **Sincronizar con otros equipos** → **Activar…**, y elige una carpeta que vean todos (OneDrive,
+iCloud Drive, Dropbox o un disco de red). Va cifrada de extremo a extremo; para añadir otro equipo escribes en él el
+código de recuperación que te enseña el primero. Las contraseñas y claves privadas no se sincronizan por carpeta.
 
 ## Manual
 

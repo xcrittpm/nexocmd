@@ -4,7 +4,7 @@ title: Privacy Policy
 permalink: /en/privacy
 ---
 
-_Last updated: November 30, 2026_
+_Last updated: December 15, 2026_
 
 This policy applies to NexoCMD for Mac, iPhone, iPad and Windows.
 
@@ -24,7 +24,7 @@ analytics, advertising, tracking or third-party tools that do so. No account is 
 and passwords, private keys and passphrases in **Windows Credential Manager**, encrypted by the system and only on
 that computer.
 
-This data never leaves your device unless you export it or turn on iCloud sync.
+This data never leaves your device unless you export it or turn on sync (iCloud or folder sync).
 
 ## iCloud sync (optional)
 
@@ -38,7 +38,18 @@ Keychain**, which Apple end-to-end encrypts and syncs across your devices.
 Folders you mark as "only on this device" are not synced. You can turn sync off at any time, and delete NexoCMD's
 data from iCloud in your device's iCloud settings.
 
-The Windows version has no sync: its data stays on your computer.
+## Sync with other computers through a folder (optional)
+
+To keep your library in step across Windows, Mac, iPhone and iPad, you can choose **a folder of your own** in
+Settings: a OneDrive, iCloud Drive or Dropbox folder, a network drive or a NAS. Each device keeps one **end-to-end
+encrypted** file there (AES-256-GCM) with your connections, folders, credentials (without their passwords),
+templates, saved commands and, if you choose, trusted hosts. The key is created on your device, stored only in its
+keychain or Windows Credential Manager, and never leaves it: to add another device you type the recovery code
+yourself. We run no servers and never receive this data.
+
+Passwords, private keys and passphrases **never** go to the folder. The service that holds the folder stores the
+encrypted files and cannot read them; it can see that you use NexoCMD, how many devices use it, the size of each file
+and when it changes. You can stop syncing at any time and delete the folder whenever you like.
 
 ## Update check
 
@@ -57,12 +68,13 @@ text, if "Copy on select" is on).
 
 ## Permissions
 
-- **Files**: only the ones you choose to upload or import (for example, a Remote Desktop Manager export), and the
+- **Files**: only the ones you choose to upload or import (for example, an export from another connection manager), and the
   Downloads folder on Mac to save downloads, screenshots and terminal text.
 - **Files on Windows**: only the ones you choose to import a key or your library, and where to save an export.
 - **Photos** (iPhone and iPad): only to **add** a screenshot when you choose to save it there. The app never reads
   your photo library.
 - **iCloud**: only if you turn on sync.
+- **Sync folder**: only the one you choose to sync with other computers.
 - **Network**: to connect to your servers.
 
 ## Network connections
