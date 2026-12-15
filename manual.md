@@ -7,7 +7,7 @@ permalink: /manual
 ## 1. Primeros pasos
 
 1. Abre NexoCMD y pulsa **+** (o ⌘N) para crear una conexión.
-2. Elige **SSH** o **RDP**, escribe el servidor (nombre o IP) y, si hace falta, el puerto.
+2. Elige el tipo (**SSH**, **RDP**, **Telnet** o **FTP**), escribe el servidor (nombre o IP) y, si hace falta, el puerto.
 3. En **Autenticación**, indica el usuario y elige **Contraseña** o **Clave privada**.
 4. Pulsa **Guardar**. Para conectar, haz doble clic en la conexión (en Mac) o pulsa **Conectar** (⌘↩).
 
@@ -73,5 +73,34 @@ JSON e importarlo en otro dispositivo. **No incluye contraseñas ni claves**, qu
 
 ## 9. Escritorio remoto (RDP)
 
-Ya puedes guardar y organizar conexiones RDP (usuario, dominio, resolución, portapapeles). La conexión al escritorio
-remoto llegará en una próxima versión.
+Crea una conexión de tipo **RDP** con el servidor, el usuario y, si hace falta, el dominio, y pulsa **Conectar**. El
+escritorio se abre en una pestaña más, junto a tus terminales, con portapapeles compartido (si lo activas en la
+conexión), sonido y la opción de usar todas tus pantallas.
+
+## 10. Túneles y herramientas de red
+
+- **Túneles**: locales, inversos y SOCKS. Se configuran en cada conexión SSH y puedes encenderlos y apagarlos desde
+  **Túneles**, sin abrir el terminal.
+- **Herramientas de red**: ping, comprobar puertos, DNS, ruta y Wake-on-LAN.
+
+## 11. Para trabajar más tranquilo
+
+- **Conexiones de producción**: márcalas en el editor y se ven en rojo. Antes de una orden que suele hacer daño
+  (reiniciar, borrar carpetas…) NexoCMD te pregunta. Es una ayuda, no una garantía.
+- **Desde tu última visita** (apagado de serie, en Ajustes): al conectar por SSH te dice si hay servicios caídos
+  nuevos, si el servidor se ha reiniciado, cambios grandes en el disco o actualizaciones pendientes.
+- **Aviso al terminar un comando largo**: si tarda 30 segundos o más y no lo estás mirando, te avisa al acabar.
+
+## 12. Sincronizar entre tus equipos
+
+- **Entre Mac, iPhone e iPad**: activa **Sincronizar con iCloud** en Ajustes. Va cifrado de extremo a extremo.
+- **Con Windows** (desde la próxima versión): en Ajustes, **Sincronizar con otros equipos** → **Activar…**, y elige
+  una carpeta que vean todos tus equipos (OneDrive, iCloud Drive, Dropbox o un disco de red). En el primer equipo se
+  crea la sincronización y te enseña un código de recuperación; en los demás, eliges la misma carpeta y escribes ese
+  código. Las contraseñas y claves privadas no van a la carpeta.
+
+## 13. En Windows
+
+Todo lo anterior funciona igual en Windows. Donde este manual dice **⌘**, en Windows es **Ctrl** (por ejemplo,
+**Ctrl+K** para ir a un servidor). Las contraseñas y claves se guardan en el **Administrador de credenciales de
+Windows**.

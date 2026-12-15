@@ -4,32 +4,48 @@ title: Novedades
 permalink: /novedades
 ---
 
+## Próximas versiones (Mac, iPhone, iPad 1.5.11 y Windows 1.3.8)
+
+- **Sincronizar con Windows**: tu biblioteca en todos tus equipos a través de una carpeta tuya (OneDrive, iCloud
+  Drive, un disco de red…), cifrada de extremo a extremo.
+- **Copiar, cortar y pegar** conexiones y carpetas.
+- Las pestañas se apartan mientras arrastras, como en un navegador.
+- El aviso «Desde tu última visita» se puede cerrar.
+- Más legible con letra grande y con contraste alto, y arreglos de una prueba de uso.
+
+## Mac, iPhone e iPad 1.5.10 — 14 de diciembre de 2026
+
+- **Color de carpeta**: sus conexiones sin color propio lo toman, también en sus pestañas.
+- «Desde tu última visita» avisa también al volver a conectar tras un corte.
+- Subir muchos archivos a la vez es mucho más rápido.
+- Arreglos de seguridad y de los servidores intermedios heredados de una carpeta.
+
+## Windows 1.3.7 — 13 de diciembre de 2026
+
+- **Conexiones de producción**: se ven en rojo y NexoCMD pregunta antes de una orden que suele hacer daño.
+- **Aviso al terminar un comando largo** y **«Desde tu última visita»** (apagado de serie).
+- **Sesiones que sobreviven** a un corte, con tmux en el servidor.
+- Pestañas y carpetas de color; subir muchos archivos es mucho más rápido.
+- Menos memoria con muchas sesiones y escritorio remoto a pantalla completa sin bordes.
+
+## Mac, iPhone e iPad 1.5.8 — diciembre de 2026
+
+- Conexiones de producción, aviso al terminar un comando largo, «Desde tu última visita» y sesiones que sobreviven.
+- Estado e historial del servidor en la ficha SSH (en el Mac).
+- Pestañas con el color de su conexión y un tema del terminal por conexión.
+- Al importar de un CSV o un XML se conserva el árbol de carpetas.
+
 ## Windows 1.2.1 — 1 de diciembre de 2026
 
-NexoCMD para Windows ahora es gratis, sin límite de conexiones ni compras.
+NexoCMD es gratis en todas las plataformas, sin límite de conexiones ni compras.
 
 ## Windows 1.0 — 29 de noviembre de 2026
 
 NexoCMD llega a Windows, en la [Microsoft Store](https://apps.microsoft.com/detail/9PJ9P1D275PD): el mismo motor que
 en Mac, iPhone e iPad, con terminal SSH, archivos SFTP/FTP/FTPS, escritorio remoto, Telnet, túneles y herramientas de
-red. La 1.0.1 trae un diseño renovado, «Ir a un servidor» con Ctrl+K y una ficha de cada servidor con sus métricas y
-sus túneles.
+red.
 
-## Mac, iPhone e iPad — 1.3 (noviembre de 2026)
+## Mac, iPhone e iPad 1.3 — noviembre de 2026
 
-En la [App Store](https://apps.apple.com/app/id6837651775): escritorio remoto, FTP y FTPS, Telnet, túneles,
-herramientas de red, credenciales compartidas, plantillas, importar conexiones de otros gestores y sincronización
-opcional con iCloud.
-
-## En desarrollo — noviembre de 2026
-
-Primera versión interna:
-
-- Gestor de conexiones con carpetas, etiquetas, favoritas y búsqueda.
-- Terminal SSH a pantalla completa con pestañas.
-- Panel de archivos SFTP que sigue al `cd` del terminal.
-- Barra de estado del servidor (CPU, memoria, disco, carga, red, tiempo encendido).
-- Gestión de claves SSH y de servidores de confianza.
-- Preparada la interfaz para escritorio remoto RDP.
-
-Próximo objetivo: **escritorio remoto RDP**.
+Escritorio remoto, FTP y FTPS, Telnet, túneles, herramientas de red, credenciales compartidas, plantillas, importar
+conexiones de otros gestores y sincronización opcional con iCloud.

@@ -4,45 +4,48 @@ title: Características
 permalink: /caracteristicas
 ---
 
-## Disponible
+NexoCMD es gratis y funciona en **Mac, iPhone, iPad y Windows**, con el mismo motor en todas las plataformas.
 
 ### Conexiones
-- Crear, editar, duplicar y eliminar conexiones SSH y RDP.
-- Carpetas, etiquetas, favoritas, recientes, color por entorno y notas.
-- Búsqueda por nombre, servidor, usuario o etiqueta.
-- Exportar e importar la configuración (sin contraseñas ni claves) como copia de seguridad.
+- **SSH**, **escritorio remoto (RDP)**, **Telnet**, **FTP/FTPS** y archivos por **SFTP**.
+- Carpetas (también de color), etiquetas, favoritas, recientes, notas y búsqueda.
+- Credenciales compartidas, plantillas y «Ir a un servidor» (⌘K / Ctrl+K).
+- Conexiones de producción: se ven en rojo y piden confirmación antes de una orden que suele hacer daño.
+- Importar de otros gestores (CSV y XML, con su árbol de carpetas) y exportar como copia de seguridad, sin
+  contraseñas ni claves.
 
-### SSH
-- Autenticación por contraseña, por teclado interactivo y por clave pública.
-- Claves Ed25519, ECDSA y RSA, en formato OpenSSH o PEM, con o sin frase de paso.
-- Verificación de la identidad del servidor: te muestra su huella la primera vez y te avisa si cambia.
-- Mantiene viva la conexión y permite reconectar con un clic (⌘R).
+### SSH y terminal
+- Contraseña, teclado interactivo y claves Ed25519, ECDSA y RSA (OpenSSH o PEM, con o sin frase de paso).
+- Comprueba siempre la huella del servidor y avisa si cambia.
+- Agente SSH, servidores intermedios (ProxyJump) y túneles locales, inversos y SOCKS.
+- Pestañas con el color de su conexión, mosaico, «Escribir en todas», comandos guardados y temas.
+- Sesiones que sobreviven a un corte (con tmux en el servidor) y aviso al terminar un comando largo.
+- Compatible con vim, htop, tmux y el resto de programas habituales.
 
-### Terminal
-- Compatible con los programas habituales de administración (vim, htop, tmux, etc.).
-- Pestañas, 10 000 líneas de historial, temas claro y oscuro y tamaño de letra ajustable.
-- Ocupa toda la ventana mientras trabajas; vuelve a tu lista de servidores sin cerrar las sesiones (⇧⌘L).
-
-### Archivos (SFTP)
-- Panel lateral junto al terminal, de ancho ajustable (⇧⌘B para mostrarlo u ocultarlo).
-- **Sigue la carpeta del terminal**: al hacer `cd`, el panel se mueve contigo (bash y zsh).
-- Subir (también arrastrando desde el Finder), descargar, renombrar, eliminar y crear carpetas.
-- Transferencias en segundo plano con progreso y cancelación, sin bloquear el terminal.
+### Archivos
+- Panel SFTP, FTP o FTPS al lado del terminal, que **sigue al `cd`** (bash y zsh).
+- Subir arrastrando, descargar, renombrar, borrar y crear carpetas, en segundo plano.
+- Editar un archivo del servidor con tu editor y subirlo al guardar, con aviso si alguien lo ha cambiado.
 
 ### Estado del servidor
-- Barra inferior con CPU, memoria, disco, carga, red y tiempo encendido, actualizada cada pocos segundos.
-- Solo lectura; disponible en servidores Linux.
+- CPU, memoria, disco, carga, red y tiempo encendido en la barra de la sesión (servidores Linux, solo lectura).
+- Historial de las últimas conexiones y «Desde tu última visita» (servicios caídos, reinicios, disco y
+  actualizaciones).
+
+### Escritorio remoto
+- Portapapeles compartido, sonido y todas tus pantallas, en una pestaña más.
+
+### Herramientas de red
+- Ping, puertos, DNS, ruta y Wake-on-LAN.
 
 ### Seguridad y privacidad
-- Contraseñas, claves y frases de paso guardadas en el llavero del dispositivo.
-- Sin cuentas, sin servidores propios, sin analíticas ni publicidad.
+- Contraseñas y claves en el llavero del dispositivo o en el Administrador de credenciales de Windows.
+- Sin cuentas, sin servidores propios, sin anuncios ni analíticas. [Política de privacidad](privacidad).
 
-### También
-- **Escritorio remoto (RDP)** para servidores y equipos Windows.
-- **Túneles** (locales, inversos y SOCKS), **agente SSH** y **servidores intermedios** (ProxyJump).
-- **FTP y FTPS**, **Telnet** y **herramientas de red** (ping, puertos, DNS, ruta y Wake-on-LAN).
-- **Sincronización con iCloud** entre Mac, iPhone e iPad, y **con Windows** a través de una carpeta tuya (OneDrive, un disco de red…), cifrada de extremo a extremo (opcional).
-- En español e inglés, y también para **Windows** ([Microsoft Store](https://apps.microsoft.com/detail/9PJ9P1D275PD)).
+### Sincronización (opcional)
+- Con iCloud entre Mac, iPhone e iPad, cifrada de extremo a extremo.
+- Con Windows, a través de una carpeta tuya (OneDrive, un disco de red…), cifrada de extremo a extremo (desde la
+  próxima versión).
 
-## En preparación
-- Transferencia de carpetas completas.
+### Idiomas
+- Español e inglés.
