@@ -94,10 +94,12 @@ conexión), sonido y la opción de usar todas tus pantallas.
 ## 12. Sincronizar entre tus equipos
 
 - **Entre Mac, iPhone e iPad**: activa **Sincronizar con iCloud** en Ajustes. Va cifrado de extremo a extremo.
-- **Con Windows** (desde la próxima versión): en Ajustes, **Sincronizar con otros equipos** → **Activar…**, y elige
+- **Con Windows**: en Ajustes, **Sincronizar con otros equipos** → **Activar…**, y elige
   una carpeta que vean todos tus equipos (OneDrive, iCloud Drive, Dropbox o un disco de red). En el primer equipo se
   crea la sincronización y te enseña un código de recuperación; en los demás, eliges la misma carpeta y escribes ese
-  código. Las contraseñas y claves privadas no van a la carpeta.
+  código. Las contraseñas y claves privadas no van a la carpeta salvo que actives **Incluir contraseñas y claves
+  privadas** en cada equipo (viene apagado; al activarlo te pide identificarte). Quien tenga el código de recuperación
+  podría leerlas: guárdalo bien.
 
 ## 13. En Windows
 

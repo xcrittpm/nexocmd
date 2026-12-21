@@ -6,7 +6,16 @@ permalink: /en/whats-new
 
 *[NexoCMD in English](./) · [What’s new](whats-new) · [Support](support) · [Privacy](privacy) · [Español](../)*
 
-## Coming next (Mac, iPhone, iPad 1.5.11 and Windows 1.3.8)
+## Coming next (Mac, iPhone, iPad 1.5.16 and Windows 1.5.3)
+
+- **Include passwords in sync** with other computers: optional on each device, off by default and end-to-end
+  encrypted.
+- **Find repeated passwords** in Credentials: finds connections with the same user and password (without showing it)
+  and combines them into one credential, with Undo.
+- The **Tunnels** button shows how many are on, and turns orange if one fails.
+- Clearer texts about what is synced.
+
+## Mac, iPhone, iPad 1.5.11 and Windows 1.3.8
 
 - **Sync with Windows**: your library on all your devices through a folder of your own (OneDrive, iCloud Drive, a
   network drive…), end-to-end encrypted.

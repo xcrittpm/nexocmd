@@ -32,7 +32,8 @@ Si no esperabas el cambio, no continúes.
 Sí, y es opcional. Entre Mac, iPhone e iPad: activa **Sincronizar con iCloud** en Ajustes. Para incluir también
 Windows: en Ajustes, **Sincronizar con otros equipos** → **Activar…**, y elige una carpeta que vean todos (OneDrive,
 iCloud Drive, Dropbox o un disco de red). Va cifrada de extremo a extremo; para añadir otro equipo escribes en él el
-código de recuperación que te enseña el primero. Las contraseñas y claves privadas no se sincronizan por carpeta.
+código de recuperación que te enseña el primero. Las contraseñas y claves privadas solo viajan si activas **Incluir
+contraseñas y claves privadas** en cada equipo (apagado de serie; también van cifradas).
 
 ## Manual
 

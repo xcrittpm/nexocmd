@@ -4,7 +4,16 @@ title: Novedades
 permalink: /novedades
 ---
 
-## Próximas versiones (Mac, iPhone, iPad 1.5.11 y Windows 1.3.8)
+## Próximas versiones (Mac, iPhone, iPad 1.5.16 y Windows 1.5.3)
+
+- **Incluir contraseñas en la sincronización** con otros equipos: opcional en cada equipo, apagado de serie y cifrado
+  de extremo a extremo.
+- **Buscar contraseñas repetidas** en Credenciales: encuentra las conexiones con el mismo usuario y contraseña (sin
+  enseñarla) y júntalas en una credencial, con «Deshacer».
+- El botón **Túneles** dice cuántos hay encendidos, y avisa en naranja si alguno falla.
+- Textos más claros sobre qué se sincroniza.
+
+## Mac, iPhone, iPad 1.5.11 y Windows 1.3.8
 
 - **Sincronizar con Windows**: tu biblioteca en todos tus equipos a través de una carpeta tuya (OneDrive, iCloud
   Drive, un disco de red…), cifrada de extremo a extremo.
