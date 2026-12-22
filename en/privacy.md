@@ -6,7 +6,7 @@ permalink: /en/privacy
 
 *[NexoCMD in English](./) · [What’s new](whats-new) · [Support](support) · [Privacy](privacy) · [Español](../)*
 
-_Last updated: December 21, 2026_
+_Last updated: December 22, 2026_
 
 This policy applies to NexoCMD for Mac, iPhone, iPad and Windows.
 
@@ -23,8 +23,9 @@ analytics, advertising, tracking or third-party tools that do so. No account is 
   included in exports.
 
 **On Windows**, connections and settings are stored in the app's data folder for your user,
-and passwords, private keys and passphrases in **Windows Credential Manager**, encrypted by the system and only on
-that computer.
+and passwords, private keys and passphrases are encrypted by the system and kept only on that computer: up to version
+1.5.2, in **Windows Credential Manager**; from 1.5.3, in a **file encrypted by Windows for your user**, next to the
+app’s data.
 
 This data never leaves your device unless you export it or turn on sync (iCloud or folder sync).
 

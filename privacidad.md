@@ -4,7 +4,7 @@ title: Privacidad
 permalink: /privacidad
 ---
 
-_Última actualización: 21 de diciembre de 2026_
+_Última actualización: 22 de diciembre de 2026_
 
 NexoCMD está diseñada para que tus datos sean solo tuyos. Esta política se aplica a NexoCMD para Mac, iPhone, iPad
 y Windows.
@@ -23,8 +23,9 @@ cuenta.
   sistema. No se incluyen en las exportaciones.
 
 **En Windows**, las conexiones y los ajustes se guardan en la carpeta de datos de la app de tu usuario, y
-las contraseñas, claves privadas y frases de paso en el **Administrador de
-credenciales de Windows**, cifradas por el sistema y solo en ese equipo.
+las contraseñas, claves privadas y frases de paso, cifradas por el sistema y solo en ese equipo: hasta la versión 1.5.2, en
+el **Administrador de credenciales de Windows**; desde la 1.5.3, en un **archivo cifrado por Windows para tu usuario**,
+junto a los datos de la app.
 
 Estos datos no salen de tu dispositivo salvo que tú los exportes o actives una sincronización (con iCloud o por carpeta).
 
