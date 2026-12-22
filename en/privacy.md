@@ -6,7 +6,7 @@ permalink: /en/privacy
 
 *[NexoCMD in English](./) · [What’s new](whats-new) · [Support](support) · [Privacy](privacy) · [Español](../)*
 
-_Last updated: December 15, 2026_
+_Last updated: December 21, 2026_
 
 This policy applies to NexoCMD for Mac, iPhone, iPad and Windows.
 
@@ -49,7 +49,10 @@ templates, saved commands and, if you choose, trusted hosts. The key is created 
 keychain or Windows Credential Manager, and never leaves it: to add another device you type the recovery code
 yourself. We run no servers and never receive this data.
 
-Passwords, private keys and passphrases **never** go to the folder. The service that holds the folder stores the
+Passwords, private keys and passphrases **don't go to the folder** unless you turn on **Include passwords and private
+keys** on each device (off by default, and it asks you to identify yourself). Then they travel inside the same
+end-to-end encrypted file, only between devices that also have it on; anyone with the recovery code could read them.
+You can turn it off at any time (those already copied stay on the other devices). The service that holds the folder stores the
 encrypted files and cannot read them; it can see that you use NexoCMD, how many devices use it, the size of each file
 and when it changes. You can stop syncing at any time and delete the folder whenever you like.
 

@@ -4,7 +4,7 @@ title: Privacidad
 permalink: /privacidad
 ---
 
-_Última actualización: 15 de diciembre de 2026_
+_Última actualización: 21 de diciembre de 2026_
 
 NexoCMD está diseñada para que tus datos sean solo tuyos. Esta política se aplica a NexoCMD para Mac, iPhone, iPad
 y Windows.
@@ -50,7 +50,10 @@ comandos guardados y, si lo eliges, los servidores de confianza. La clave se cre
 llavero o en su Administrador de credenciales y no sale de él: para añadir otro equipo escribes tú el código de
 recuperación. Nosotros no tenemos ningún servidor y no recibimos esos datos.
 
-Las contraseñas, claves privadas y frases de paso **nunca** van a la carpeta. El servicio donde está la carpeta guarda
+Las contraseñas, claves privadas y frases de paso **no van a la carpeta** salvo que actives **Incluir contraseñas y
+claves privadas** en cada equipo (viene apagado y pide identificarte). Entonces viajan dentro del mismo archivo cifrado
+de extremo a extremo, solo entre los equipos que también lo tienen activado; quien tenga el código de recuperación
+podría leerlas. Puedes apagarlo cuando quieras (las ya copiadas siguen en los otros equipos). El servicio donde está la carpeta guarda
 los archivos cifrados y no puede leerlos; sí puede ver que usas NexoCMD, cuántos equipos la usan, el tamaño de cada
 archivo y cuándo cambia. Puedes dejar de sincronizar en cualquier momento y borrar la carpeta cuando quieras.
 
