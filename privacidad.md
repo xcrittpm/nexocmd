@@ -4,6 +4,8 @@ title: Privacidad
 permalink: /privacidad
 ---
 
+*[English version](en/privacy)*
+
 _Última actualización: 24 de diciembre de 2026_
 
 Esta política se aplica a NexoCMD para Mac, iPhone, iPad y Windows.
@@ -184,5 +186,3 @@ Si esta política cambia, publicaremos la nueva versión en esta página con su 
 ## Contacto
 
 Para cualquier pregunta sobre privacidad: **{{ site.contact_email }}**.
-
-[English version](en/privacy)
