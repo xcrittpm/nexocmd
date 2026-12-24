@@ -39,11 +39,11 @@ NexoCMD es gratis y funciona en **Mac, iPhone, iPad y Windows**, con el mismo mo
 - Ping, puertos, DNS, ruta y Wake-on-LAN.
 
 ### Seguridad y privacidad
-- Contraseñas y claves en el llavero del dispositivo o en el Administrador de credenciales de Windows.
+- Contraseñas y claves en el llavero del dispositivo o, en Windows, cifradas por el sistema.
 - Sin cuentas, sin servidores propios, sin anuncios ni analíticas. [Política de privacidad](privacidad).
 
 ### Sincronización (opcional)
-- Con iCloud entre Mac, iPhone e iPad, cifrada de extremo a extremo.
+- Con iCloud entre Mac, iPhone e iPad, cifrada en tu iCloud.
 - Con Windows, a través de una carpeta tuya (OneDrive, un disco de red…), cifrada de extremo a extremo (desde la
   próxima versión).
 

@@ -28,7 +28,8 @@ En **Más → Claves SSH** puedes importar una clave desde un archivo o pegarla.
 clave tiene frase de paso, puedes guardarla o dejar que NexoCMD te la pida al conectar. Después, en la conexión,
 elige **Clave privada** y selecciona la clave.
 
-Las claves se guardan cifradas en el llavero de tu dispositivo y nunca salen de él.
+Las claves se guardan cifradas en tu dispositivo. Solo salen de él si activas el llavero de iCloud o incluyes las
+contraseñas y claves en la sincronización por carpeta.
 
 ## 4. El terminal
 
@@ -93,7 +94,8 @@ conexión), sonido y la opción de usar todas tus pantallas.
 
 ## 12. Sincronizar entre tus equipos
 
-- **Entre Mac, iPhone e iPad**: activa **Sincronizar con iCloud** en Ajustes. Va cifrado de extremo a extremo.
+- **Entre Mac, iPhone e iPad**: **Sincronizar con iCloud** viene activado y puedes apagarlo en Ajustes. Va
+  cifrado en tu iCloud.
 - **Con Windows**: en Ajustes, **Sincronizar con otros equipos** → **Activar…**, y elige
   una carpeta que vean todos tus equipos (OneDrive, iCloud Drive, Dropbox o un disco de red). En el primer equipo se
   crea la sincronización y te enseña un código de recuperación; en los demás, eliges la misma carpeta y escribes ese
@@ -104,5 +106,5 @@ conexión), sonido y la opción de usar todas tus pantallas.
 ## 13. En Windows
 
 Todo lo anterior funciona igual en Windows. Donde este manual dice **⌘**, en Windows es **Ctrl** (por ejemplo,
-**Ctrl+K** para ir a un servidor). Las contraseñas y claves se guardan en el **Administrador de credenciales de
-Windows**.
+**Ctrl+K** para ir a un servidor). Las contraseñas y claves se guardan cifradas por Windows para
+tu usuario.
